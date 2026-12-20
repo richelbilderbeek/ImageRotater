@@ -8,5 +8,4 @@ ImageRotater is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.git
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/ImageRotater)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
